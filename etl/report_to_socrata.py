@@ -123,7 +123,7 @@ def main(args):
         SO_TOKEN,
         username=SO_KEY,
         password=SO_SECRET,
-        timeout=180,
+        timeout=60 * 15,
     )
 
     logging.info(f"Downloading Report from AgileAssets: {report_name}")
